@@ -5,6 +5,7 @@
 /demo                   /demo.html      200
 /warden                 /warden.html    200
 /accord                 /accord.html    200
+/pilot                  /demo.html      200
 
 # Legal pages (both slug variants)
 /privacy                /  200
@@ -18,8 +19,8 @@
 /about                  /  200
 /about-us               /  200
 /careers                /  200
-/contact                /  200
-/contact-us             /  200
+/contact                /demo.html  200
+/contact-us             /demo.html  200
 
 # Platform / product pages (legacy routes)
 /agent-007              /  200

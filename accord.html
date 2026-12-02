@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ACCORD // CLOUD ISSO — TrustNovaOps</title>
+<title>ACCORD Prototype (Sample Data) — TrustNovaOps</title>
+<meta name="description" content="Try the ACCORD prototype: a browser-only tracker for controls, evidence, findings, POA&amp;M remediation, and readiness reports. Ships with fictional sample data. Nothing you enter leaves your browser.">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <style>
@@ -28,6 +29,13 @@
 
   /* Layout */
   #app { display: flex; min-height: 100vh; }
+  #proto-bar { display:flex; align-items:center; gap:10px 16px; flex-wrap:wrap; padding:8px 20px; background:#140e00; border-bottom:1px solid rgba(232,160,32,.35); font-size:12px; line-height:1.5; color:#c9b48a; }
+  #proto-bar .pb-pill { font-family:var(--mono); font-size:9px; letter-spacing:.14em; text-transform:uppercase; background:#e8a020; color:#000; padding:3px 9px; font-weight:700; white-space:nowrap; }
+  #proto-bar .pb-text { flex:1; min-width:240px; }
+  #proto-bar .pb-text strong { color:#e8a020; font-weight:600; }
+  #proto-bar .pb-links { display:flex; gap:14px; align-items:center; white-space:nowrap; }
+  #proto-bar a { color:#e8a020; text-decoration:none; font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; }
+  #proto-bar a.pb-cta { background:#e8a020; color:#000; padding:5px 12px; font-weight:700; }
   #sidebar { width: 240px; background: var(--surface); border-right: 1px solid var(--border); padding: 0; flex-shrink: 0; display: flex; flex-direction: column; }
   #main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
   #topbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 24px; display: flex; align-items: center; gap: 16px; }
@@ -440,6 +448,11 @@
 </style>
 </head>
 <body>
+<div id="proto-bar" role="note">
+  <span class="pb-pill">Prototype · Sample data</span>
+  <span class="pb-text">This early ACCORD prototype ships with fictional sample data. Anything you enter is stored only in this browser's local storage and is never sent to TrustNovaOps. <strong>Do not enter classified, CUI, export-controlled, personal, or sensitive security information.</strong></span>
+  <span class="pb-links"><a href="/">← TrustNovaOps.com</a><a href="/demo" class="pb-cta">Request a pilot</a></span>
+</div>
 <div id="app">
   <!-- Sidebar -->
   <nav id="sidebar">
@@ -483,7 +496,7 @@
       <hr class="sidebar-divider">
       <div class="sidebar-product">ACCORD <span>//</span> CLOUD ISSO</div>
       <div class="sidebar-subtitle">AWS Cloud ISSO · ATO Controls<br>&amp; POA&amp;M Evidence Tracker</div>
-      <div class="sidebar-badge">AGT-06 // COMPLIANCE</div>
+      <div class="sidebar-badge">PROTOTYPE // SAMPLE DATA</div>
     </div>
 
     <div class="nav-section">◈ ISSO Ops</div>
@@ -534,7 +547,7 @@
         </svg>
         <div class="sidebar-footer-brand">TrustNovaOps.com</div>
       </div>
-      <div class="sidebar-footer-sub">ACCORD v1.0 · AWS Cloud ISSO</div>
+      <div class="sidebar-footer-sub">ACCORD prototype · AWS Cloud ISSO sample</div>
       <div class="sidebar-footer-tags">
         <span class="tag-pill">FedRAMP</span>
         <span class="tag-pill">NIST 800-53</span>
@@ -576,7 +589,7 @@
 <div id="toast"></div>
 
 <!-- ── ISSO Assistant Chatbot ─────────────────────────────────────────────── -->
-<button id="chat-fab" onclick="toggleChat()" title="ISSO Assistant — AI-Powered">⚡</button>
+<button id="chat-fab" onclick="toggleChat()" title="ISSO Assistant (rule-based help)">⚡</button>
 
 <div id="chat-panel" class="hidden">
   <div class="chat-header">
@@ -587,7 +600,7 @@
     </svg>
     <div class="chat-header-info">
       <div class="chat-header-name">ISSO Assistant</div>
-      <div class="chat-header-status">Online · Contextual AI</div>
+      <div class="chat-header-status">Built-in help · rule-based, not AI</div>
     </div>
     <button class="chat-close-btn" onclick="toggleChat()">✕</button>
   </div>
@@ -961,7 +974,7 @@ function renderDashboard() {
 
   <div class="charts-row">
     <div class="chart-card">
-      <h3>Implementation Status <div class="ai-tip" style="display:inline-block;margin-left:6px"><span class="ai-chip">Predictive Analytics</span><div class="ai-tooltip">AI projects ATO readiness trajectory based on POA&M close rates</div></div><span class="chart-card-hint">click slice to drill →</span></h3>
+      <h3>Implementation Status<span class="chart-card-hint">click slice to drill →</span></h3>
       <div class="chart-wrap"><canvas id="statusChart"></canvas></div>
     </div>
     <div class="chart-card">
@@ -972,7 +985,7 @@ function renderDashboard() {
 
   <div class="charts-row">
     <div class="chart-card">
-      <h3>Controls by Family <div class="ai-tip" style="display:inline-block;margin-left:6px"><span class="ai-chip">Anomaly Detect</span><div class="ai-tooltip">AI flags families with high gap ratios or stale review dates</div></div><span class="chart-card-hint">click bar to drill →</span></h3>
+      <h3>Controls by Family<span class="chart-card-hint">click bar to drill →</span></h3>
       <div class="chart-wrap" style="height:240px"><canvas id="familyChart"></canvas></div>
     </div>
     <div class="chart-card">
@@ -1142,7 +1155,7 @@ function renderControls() {
   return `
   <div class="table-wrap">
     <div class="table-header">
-      <h3>◈ CRM Controls — ${rows.length} of ${controls.length} <div class="ai-tip" style="display:inline-block;margin-left:6px"><span class="ai-chip">Semantic Search</span><div class="ai-tooltip">Search understands control intent, not just keyword matches</div></div></h3>
+      <h3>◈ CRM Controls — ${rows.length} of ${controls.length} <div class="ai-tip" style="display:inline-block;margin-left:6px"><span class="ai-chip">Synonym Search</span><div class="ai-tooltip">Search expands common compliance terms and synonyms, not just exact keywords</div></div></h3>
       <select onchange="ctrlFilter.family=this.value;render()">
         <option value="">All Families</option>
         ${families.map(f=>`<option value="${f}" ${ctrlFilter.family===f?'selected':''}>${f} — ${FAMILY_NAMES[f]||f}</option>`).join('')}
@@ -1229,7 +1242,7 @@ function renderPOAM() {
   return `
   <div class="table-wrap">
     <div class="table-header">
-      <h3>◈ POA&amp;M Register — ${rows.length} of ${poams.length} <div class="ai-tip" style="display:inline-block;margin-left:6px"><span class="ai-chip">Auto-Tag</span><div class="ai-tooltip">AI auto-suggests severity and control linkage from finding text</div></div></h3>
+      <h3>◈ POA&amp;M Register — ${rows.length} of ${poams.length}</h3>
       <select onchange="poamFilter.severity=this.value;render()">
         <option value="">All Severities</option>
         ${PICKLISTS.poam_severity.map(s=>`<option value="${s}" ${poamFilter.severity===s?'selected':''}>${s}</option>`).join('')}
@@ -1759,8 +1772,8 @@ function renderEvidence() {
     <div class="table-header">
       <h3>◈ Evidence Inventory — ${items.length} of ${allItems.length}
         <div class="ai-tip" style="display:inline-block;margin-left:6px">
-          <span class="ai-chip">Entity Extraction</span>
-          <div class="ai-tooltip">AI parses evidence strings and classifies artifact types automatically</div>
+          <span class="ai-chip">Auto-Classify</span>
+          <div class="ai-tooltip">Rule-based parsing classifies evidence references by artifact type</div>
         </div>
       </h3>
       <select onchange="evidFilter.type=this.value;render()">
