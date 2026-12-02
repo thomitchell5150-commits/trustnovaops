@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Request a Demo — TrustNovaOps</title>
-<meta name="description" content="See the Nova agent fleet in action against your actual threat profile. Live session, no slides, no BS.">
+<title>Request a Design-Partner Pilot — ACCORD by TrustNovaOps</title>
+<meta name="description" content="Request a limited, jointly scoped design-partner pilot of ACCORD, early-stage compliance evidence operations software for small and midsize U.S. defense contractors.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' fill='%2307090e'/%3E%3Cpolygon points='26,3 45,14 45,38 26,49 7,38 7,14' fill='none' stroke='%23e8a020' stroke-width='2.5' opacity='.55'/%3E%3Cline x1='26' y1='26' x2='37' y2='20' stroke='%23e8a020' stroke-width='1.2' opacity='.4'/%3E%3Cline x1='26' y1='26' x2='37' y2='32' stroke='%23e8a020' stroke-width='1.2' opacity='.4'/%3E%3Cline x1='26' y1='26' x2='26' y2='38' stroke='%23e8a020' stroke-width='1.2' opacity='.4'/%3E%3Cline x1='26' y1='26' x2='15' y2='32' stroke='%23e8a020' stroke-width='1.2' opacity='.4'/%3E%3Cline x1='26' y1='26' x2='15' y2='20' stroke='%23e8a020' stroke-width='1.2' opacity='.4'/%3E%3Cline x1='26' y1='26' x2='26' y2='14' stroke='%23e8a020' stroke-width='1.2' opacity='.4'/%3E%3Ccircle cx='37' cy='20' r='3' fill='%23e8a020' opacity='.8'/%3E%3Ccircle cx='37' cy='32' r='3' fill='%23e8a020' opacity='.8'/%3E%3Ccircle cx='26' cy='38' r='3' fill='%23e8a020' opacity='.8'/%3E%3Ccircle cx='15' cy='32' r='3' fill='%23e8a020' opacity='.8'/%3E%3Ccircle cx='15' cy='20' r='3' fill='%23e8a020' opacity='.8'/%3E%3Ccircle cx='26' cy='14' r='3' fill='%23e8a020' opacity='.8'/%3E%3Ccircle cx='26' cy='26' r='5.5' fill='%23e8a020'/%3E%3C/svg%3E">
@@ -305,12 +305,34 @@ footer{
 .footer-link:hover{color:var(--amber)}
 .footer-copy{font-family:var(--mono);font-size:11px;color:var(--muted);opacity:0.4}
 
+
+/* PILOT PAGE */
+.discuss{margin-top:32px;border:1px solid var(--border);background:var(--surface);padding:22px}
+.discuss-h{font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+.discuss ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.discuss li{font-size:14px;color:var(--text);display:flex;gap:10px;line-height:1.5}
+.discuss li::before{content:'→';color:var(--amber);font-family:var(--mono);flex-shrink:0}
+.scope-note{margin-top:24px;font-size:12px;font-weight:300;color:#8898b8;line-height:1.7;border-left:2px solid var(--border);padding-left:12px}
+.scope-note a{display:block;margin-top:8px;font-family:var(--mono);font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.page-desc{color:#8898b8}
+.trust-text{color:#8898b8}
+.sensitive-note{
+  font-family:var(--mono);font-size:11px;line-height:1.6;color:#e5b45a;
+  background:rgba(232,160,32,.07);border:1px solid rgba(232,160,32,.35);
+  padding:12px 14px;margin-bottom:24px;
+}
+.sensitive-note strong{display:block;color:var(--amber);font-weight:500;margin-bottom:4px}
+.form-card-sub{font-family:var(--sans);font-size:13px;font-weight:300;color:#8898b8;letter-spacing:0;margin-bottom:18px}
+.f-label{color:#8898b8}
+#err-submit{margin-top:0;text-align:center}
+
 @media(max-width:860px){
   nav{padding:0 24px}
   .page{grid-template-columns:1fr;padding:48px 24px 72px;gap:52px}
   .page-h1{font-size:52px}
   .f-row{grid-template-columns:1fr}
-  .f-check-grid{grid-template-columns:repeat(2,1fr)}
+  .form-card{padding:32px 20px}
+  .nav-dropdown{display:none}
   .stat-row{gap:24px}
   footer{padding:28px 24px}
 }
@@ -323,17 +345,19 @@ footer{
 <body>
 
 <nav>
-  <a href="/" class="nav-logo" style="display:flex;align-items:center;gap:10px">
-    <svg width="26" height="26" viewBox="0 0 52 52" fill="none" style="flex-shrink:0"><polygon points="26,3 45,14 45,38 26,49 7,38 7,14" fill="none" stroke="#e8a020" stroke-width="1.8" opacity=".5"/><line x1="26" y1="26" x2="37" y2="20" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="37" y2="32" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="26" y2="38" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="15" y2="32" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="15" y2="20" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="26" y2="14" stroke="#e8a020" stroke-width="1" opacity=".38"/><circle cx="37" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="37" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="38" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="14" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="26" r="4" fill="#e8a020"/></svg>
+  <a href="/" class="nav-logo" style="display:flex;align-items:center;gap:10px" aria-label="TrustNovaOps home">
+    <svg width="26" height="26" viewBox="0 0 52 52" fill="none" style="flex-shrink:0" aria-hidden="true"><polygon points="26,3 45,14 45,38 26,49 7,38 7,14" fill="none" stroke="#e8a020" stroke-width="1.8" opacity=".5"/><line x1="26" y1="26" x2="37" y2="20" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="37" y2="32" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="26" y2="38" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="15" y2="32" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="15" y2="20" stroke="#e8a020" stroke-width="1" opacity=".38"/><line x1="26" y1="26" x2="26" y2="14" stroke="#e8a020" stroke-width="1" opacity=".38"/><circle cx="37" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="37" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="38" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="14" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="26" r="4" fill="#e8a020"/></svg>
     TrustNova<span>Ops</span>
   </a>
   <div class="nav-right-group">
     <div class="nav-dropdown" id="appsDropdown">
-      <button class="nav-dropdown-toggle" onclick="document.getElementById('appsDropdown').classList.toggle('open')" aria-expanded="false" aria-haspopup="true">
-        Applications <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <button class="nav-dropdown-toggle" onclick="var d=document.getElementById('appsDropdown');d.classList.toggle('open');this.setAttribute('aria-expanded',d.classList.contains('open'))" aria-expanded="false" aria-haspopup="true">
+        Demos <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="nav-dropdown-menu">
-        <a href="/accord" class="nav-dropdown-item">TrustNovaOps ACCORD // AWS Cloud ISSO Tracker</a>
+        <a href="/accord" class="nav-dropdown-item">ACCORD // Prototype with sample data</a>
+        <a href="/platform" class="nav-dropdown-item">NOVA platform // Concept demo, simulated data</a>
+        <a href="/warden" class="nav-dropdown-item">WARDEN // Planned concept</a>
       </div>
     </div>
     <a href="/" class="nav-back">Back to site</a>
@@ -342,79 +366,60 @@ footer{
 
 <main class="page">
 
-  <!-- LEFT: PITCH -->
+  <!-- LEFT: PILOT OFFER -->
   <div class="left-col">
-    <div class="page-eyebrow">Request a Demo</div>
-    <h1 class="page-h1">SEE THE<br>AGENTS<br><em>LIVE.</em></h1>
+    <div class="page-eyebrow">Design-partner pilot</div>
+    <h1 class="page-h1">HELP US<br>SHAPE<br><em>ACCORD.</em></h1>
     <p class="page-desc">
-      A TrustNovaOps engineer walks you through a <strong>live deployment against your actual threat profile.</strong> No recorded walkthrough. No generic slide deck.
+      TrustNovaOps is inviting a small number of <strong>small and midsize U.S. defense contractors</strong> to explore a limited, jointly scoped pilot of ACCORD, our early-stage software for organizing control requirements, evidence, findings, remediation owners, and review history.
     </p>
 
     <div class="trust-list">
       <div class="trust-item">
-        <div class="trust-check">✓</div>
-        <div class="trust-text"><strong>Live session in your environment</strong> — we connect to your stack and show real telemetry, not sandbox data</div>
+        <div class="trust-check">→</div>
+        <div class="trust-text"><strong>Limited and jointly scoped.</strong> We agree with you on a narrow, practical scope. There is no fixed package.</div>
       </div>
       <div class="trust-item">
-        <div class="trust-check">✓</div>
-        <div class="trust-text"><strong>Tailored to your compliance requirements</strong> — HIPAA, GDPR, CCPA, or PCI. We map to what matters to you</div>
+        <div class="trust-check">→</div>
+        <div class="trust-text"><strong>Selected organizations.</strong> We're starting with a few partners whose needs match what ACCORD is meant to do.</div>
       </div>
       <div class="trust-item">
-        <div class="trust-check">✓</div>
-        <div class="trust-text"><strong>Response in under 1 business day</strong> — an engineer, not a BDR, contacts you to schedule</div>
+        <div class="trust-check">→</div>
+        <div class="trust-text"><strong>Terms set case by case.</strong> Timing, scope, and any commercial terms are discussed and agreed with each partner.</div>
       </div>
       <div class="trust-item">
-        <div class="trust-check">✓</div>
-        <div class="trust-text"><strong>30-day full trial activated immediately after</strong> — all 6 agents, no credit card</div>
-      </div>
-      <div class="trust-item">
-        <div class="trust-check">✓</div>
-        <div class="trust-text">No runbook sales pitch. If it's not the right fit, we'll tell you straight</div>
+        <div class="trust-check">→</div>
+        <div class="trust-text"><strong>An honest fit check.</strong> If ACCORD isn't the right fit for where your team is now, we'll say so.</div>
       </div>
     </div>
 
-    <div class="agent-badges">
-      <div class="agent-badge"><span>AGT-01</span> SENTINEL</div>
-      <div class="agent-badge"><span>AGT-02</span> VAULT</div>
-      <div class="agent-badge"><span>AGT-03</span> STRIKER</div>
-      <div class="agent-badge"><span>AGT-04</span> NIMBUS</div>
-      <div class="agent-badge"><span>AGT-05</span> LEDGER</div>
-      <div class="agent-badge"><span>AGT-06</span> ACCORD</div>
+    <div class="discuss">
+      <div class="discuss-h">What we'd like to discuss</div>
+      <ul>
+        <li>Your current evidence and remediation workflow</li>
+        <li>The framework or assessment you are preparing for</li>
+        <li>The most time-consuming manual steps</li>
+        <li>What result would make a pilot useful to you</li>
+      </ul>
     </div>
 
-    <div class="social-proof">
-      <div class="stat-row">
-        <div class="stat">
-          <div class="stat-num">&lt;90ms</div>
-          <div class="stat-label">Mean time to contain</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">83%</div>
-          <div class="stat-label">Auto-resolved, no human</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">99.7%</div>
-          <div class="stat-label">Detection accuracy</div>
-        </div>
-      </div>
+    <div class="scope-note">
+      ACCORD supports evidence organization, readiness work, and remediation tracking. It does not certify, authorize, or guarantee compliance with CMMC or any other framework.
+      <a href="/accord">Try the ACCORD prototype (sample data) →</a>
     </div>
   </div>
 
   <!-- RIGHT: FORM -->
   <div class="form-card">
     <div id="formWrap">
-      <div class="form-card-title">BOOK YOUR SESSION</div>
-      <div class="form-card-sub">
-        <span><span class="dot-live"></span>&nbsp;Engineers available — typical response &lt;4 hours</span>
+      <div class="form-card-title">REQUEST A DESIGN-PARTNER PILOT</div>
+      <div class="form-card-sub">Tell us a little about your team. A short, high-level description is enough.</div>
+
+      <div class="sensitive-note" role="note">
+        <strong>Do not submit classified, CUI, export-controlled, personal, or sensitive security information.</strong>
+        Keep answers general. Please don't include system details, findings, or evidence.
       </div>
 
-      <!--
-        Netlify form handling:
-        - The `netlify` attribute enables Netlify Forms
-        - `netlify-honeypot` catches bots
-        - `data-netlify-success` redirects on JS-off submissions
-        Remove the action attribute if you handle success with JS only
-      -->
       <form
         name="demo-request"
         method="POST"
@@ -424,98 +429,104 @@ footer{
         novalidate
       >
         <input type="hidden" name="form-name" value="demo-request">
+        <input type="hidden" name="request_type" value="design-partner-pilot">
         <p class="f-honeypot"><label>Don't fill this out: <input name="bot-field"></label></p>
 
         <div class="f-row">
           <div class="f-group">
             <label class="f-label" for="fname">First Name <span class="req">*</span></label>
-            <input class="f-input" type="text" id="fname" name="first_name" autocomplete="given-name" placeholder="Jane">
+            <input class="f-input" type="text" id="fname" name="first_name" autocomplete="given-name" maxlength="80" placeholder="Jane">
             <span class="f-err-msg" id="err-fname">Required</span>
           </div>
           <div class="f-group">
             <label class="f-label" for="lname">Last Name <span class="req">*</span></label>
-            <input class="f-input" type="text" id="lname" name="last_name" autocomplete="family-name" placeholder="Smith">
+            <input class="f-input" type="text" id="lname" name="last_name" autocomplete="family-name" maxlength="80" placeholder="Smith">
             <span class="f-err-msg" id="err-lname">Required</span>
           </div>
         </div>
 
         <div class="f-group">
           <label class="f-label" for="email">Work Email <span class="req">*</span></label>
-          <input class="f-input" type="email" id="email" name="email" autocomplete="email" placeholder="jane@company.com">
+          <input class="f-input" type="email" id="email" name="email" autocomplete="email" maxlength="160" placeholder="jane@company.com">
           <span class="f-err-msg" id="err-email">Enter a valid work email</span>
         </div>
 
         <div class="f-row">
           <div class="f-group">
             <label class="f-label" for="company">Company <span class="req">*</span></label>
-            <input class="f-input" type="text" id="company" name="company" autocomplete="organization" placeholder="Acme Corp">
+            <input class="f-input" type="text" id="company" name="company" autocomplete="organization" maxlength="120" placeholder="Company name">
             <span class="f-err-msg" id="err-company">Required</span>
           </div>
           <div class="f-group">
-            <label class="f-label" for="title">Job Title</label>
-            <input class="f-input" type="text" id="title" name="job_title" autocomplete="organization-title" placeholder="CISO / IT Director">
+            <label class="f-label" for="role">Your Role</label>
+            <select class="f-select" id="role" name="role">
+              <option value="" selected>Select one</option>
+              <option>Owner / Executive</option>
+              <option>Security leader</option>
+              <option>ISSO</option>
+              <option>Compliance lead</option>
+              <option>IT manager</option>
+              <option>Consultant / advisor</option>
+              <option>Other</option>
+            </select>
           </div>
         </div>
 
         <div class="f-row">
           <div class="f-group">
-            <label class="f-label" for="seats">Workstation Count <span class="req">*</span></label>
-            <select class="f-select" id="seats" name="workstation_count">
-              <option value="" disabled selected>Select range</option>
-              <option value="1-50">1 – 50</option>
-              <option value="51-200">51 – 200</option>
-              <option value="201-500">201 – 500</option>
-              <option value="501-2000">501 – 2,000</option>
-              <option value="2000+">2,000+</option>
+            <label class="f-label" for="size">Company Size</label>
+            <select class="f-select" id="size" name="company_size">
+              <option value="" selected>Select range</option>
+              <option value="1-50">1 – 50 employees</option>
+              <option value="51-200">51 – 200 employees</option>
+              <option value="201-500">201 – 500 employees</option>
+              <option value="501-1000">501 – 1,000 employees</option>
+              <option value="1000+">1,000+ employees</option>
             </select>
-            <span class="f-err-msg" id="err-seats">Please select a range</span>
           </div>
           <div class="f-group">
-            <label class="f-label" for="concern">Primary Concern</label>
-            <select class="f-select" id="concern" name="primary_concern">
-              <option value="" disabled selected>Select one</option>
-              <option>Data exfiltration / DLP</option>
-              <option>Ransomware response</option>
-              <option>Compliance (HIPAA / GDPR)</option>
-              <option>Insider threat</option>
-              <option>Cloud / shadow IT</option>
-              <option>All of the above</option>
+            <label class="f-label" for="framework">Preparing For</label>
+            <select class="f-select" id="framework" name="framework">
+              <option value="" selected>Select one</option>
+              <option>CMMC Level 1</option>
+              <option>CMMC Level 2</option>
+              <option>NIST SP 800-171 self-assessment</option>
+              <option>NIST SP 800-53 / RMF</option>
+              <option>FedRAMP</option>
+              <option>Other / not sure yet</option>
             </select>
           </div>
         </div>
 
         <div class="f-divider"></div>
 
-        <label class="f-check-label">Agents you want to see in the demo</label>
-        <div class="f-check-grid">
-          <label class="f-check"><input type="checkbox" name="agents" value="SENTINEL"><span>SENTINEL</span></label>
-          <label class="f-check"><input type="checkbox" name="agents" value="VAULT"><span>VAULT</span></label>
-          <label class="f-check"><input type="checkbox" name="agents" value="STRIKER"><span>STRIKER</span></label>
-          <label class="f-check"><input type="checkbox" name="agents" value="NIMBUS"><span>NIMBUS</span></label>
-          <label class="f-check"><input type="checkbox" name="agents" value="LEDGER"><span>LEDGER</span></label>
-          <label class="f-check"><input type="checkbox" name="agents" value="ACCORD"><span>ACCORD</span></label>
-        </div>
-
         <div class="f-group">
-          <label class="f-label" for="notes">Anything else?</label>
-          <textarea class="f-textarea" id="notes" name="notes" placeholder="Current tooling, specific compliance deadlines, or questions for the engineer…"></textarea>
+          <label class="f-label" for="workflow">How do you manage evidence and remediation today?</label>
+          <textarea class="f-textarea" id="workflow" name="current_workflow" maxlength="1000" placeholder="e.g. spreadsheets plus a shared drive, a GRC tool, tickets…"></textarea>
+        </div>
+        <div class="f-group">
+          <label class="f-label" for="manual">Most time-consuming manual steps</label>
+          <textarea class="f-textarea" id="manual" name="manual_steps" maxlength="1000" placeholder="e.g. chasing owners for updates, re-collecting screenshots each cycle…"></textarea>
+        </div>
+        <div class="f-group">
+          <label class="f-label" for="success">What would make a pilot useful to you?</label>
+          <textarea class="f-textarea" id="success" name="pilot_success" maxlength="1000" placeholder="The result you'd want to see"></textarea>
         </div>
 
         <div class="f-submit-wrap">
-          <button type="submit" class="f-submit" id="submitBtn">REQUEST DEMO →</button>
+          <button type="submit" class="f-submit" id="submitBtn">REQUEST A PILOT →</button>
+          <div class="f-err-msg" id="err-submit" role="alert">Something went wrong sending your request. Please try again.</div>
           <div class="f-legal">
-            By submitting you agree to our <a href="/privacy" style="color:var(--muted)">Privacy Policy</a>.
-            We will never sell your data or add you to bulk marketing lists.
+            We use what you send only to look at a possible pilot and to contact you about it. We won't sell your information or add you to bulk marketing lists.
           </div>
         </div>
       </form>
     </div>
 
-    <div class="form-success" id="formSuccess">
+    <div class="form-success" id="formSuccess" role="status">
       <div class="success-mark">✓</div>
-      <div class="success-h">YOU'RE IN.</div>
-      <div class="success-sub">A TrustNovaOps engineer will reach out within 1 business day to schedule your live session.</div>
-      <div class="success-detail">Check your inbox — including spam, just in case.</div>
+      <div class="success-h">THANK YOU.</div>
+      <div class="success-sub">We've received your request. We'll review it and reply by email to set up an introductory conversation if a pilot looks like a good fit.</div>
     </div>
   </div>
 
@@ -523,15 +534,14 @@ footer{
 
 <footer>
   <a href="/" class="footer-logo" style="display:flex;align-items:center;gap:10px">
-    <svg width="20" height="20" viewBox="0 0 52 52" fill="none"><polygon points="26,3 45,14 45,38 26,49 7,38 7,14" fill="none" stroke="#e8a020" stroke-width="2" opacity=".5"/><circle cx="37" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="37" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="38" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="14" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="26" r="4" fill="#e8a020"/></svg>
+    <svg width="20" height="20" viewBox="0 0 52 52" fill="none" aria-hidden="true"><polygon points="26,3 45,14 45,38 26,49 7,38 7,14" fill="none" stroke="#e8a020" stroke-width="2" opacity=".5"/><circle cx="37" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="37" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="38" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="32" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="15" cy="20" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="14" r="2.2" fill="#e8a020" opacity=".75"/><circle cx="26" cy="26" r="4" fill="#e8a020"/></svg>
     TrustNova<span>Ops</span>
   </a>
   <div class="footer-links">
-    <a href="/security" class="footer-link">Security</a>
-    <a href="/privacy" class="footer-link">Privacy</a>
-    <a href="/compliance" class="footer-link">Compliance</a>
-    <a href="/docs" class="footer-link">Docs</a>
-    <a href="/status" class="footer-link">Status</a>
+    <a href="/" class="footer-link">Home</a>
+    <a href="/#mvp" class="footer-link">ACCORD MVP</a>
+    <a href="/accord" class="footer-link">ACCORD Demo</a>
+    <a href="/#roadmap" class="footer-link">Roadmap</a>
   </div>
   <div class="footer-copy">© 2026 TrustNovaOps.com</div>
 </footer>
@@ -570,7 +580,7 @@ function requiredSelect(id, errId) {
 }
 
 // Clear error on input
-['fname','lname','email','company','seats'].forEach(id => {
+['fname','lname','email','company'].forEach(id => {
   const el = document.getElementById(id);
   if (!el) return;
   el.addEventListener('input', () => {
@@ -588,27 +598,31 @@ document.getElementById('demoForm').addEventListener('submit', async function(e)
   const v2 = required('lname','err-lname');
   const v3 = validEmail('email','err-email');
   const v4 = required('company','err-company');
-  const v5 = requiredSelect('seats','err-seats');
-
-  if (!v1 || !v2 || !v3 || !v4 || !v5) {
+  if (!v1 || !v2 || !v3 || !v4) {
     // Scroll first error into view
     document.querySelector('.f-input.err, .f-select.err')?.scrollIntoView({behavior:'smooth',block:'center'});
     return;
   }
 
   const btn = document.getElementById('submitBtn');
+  const submitErr = document.getElementById('err-submit');
+  submitErr.classList.remove('show');
   btn.disabled = true;
   btn.textContent = 'SENDING…';
 
   try {
     const formData = new FormData(this);
-    await fetch('/', {
+    const res = await fetch('/', {
       method: 'POST',
       headers: {'Content-Type': 'application/x-www-form-urlencoded'},
       body: new URLSearchParams(formData).toString()
     });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
   } catch(_) {
-    // Still show success — Netlify may have received it
+    btn.disabled = false;
+    btn.textContent = 'REQUEST A PILOT →';
+    submitErr.classList.add('show');
+    return;
   }
 
   document.getElementById('formWrap').style.display = 'none';
