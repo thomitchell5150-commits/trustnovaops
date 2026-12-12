@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-display: "Bebas Neue", "IBM Plex Sans", sans-serif;
+
+  --color-ink-950: #05070c;
+  --color-ink-900: #08090f;
+  --color-ink-850: #0b0f19;
+  --color-ink-800: #0e1220;
+  --color-ink-750: #121829;
+  --color-ink-700: #182033;
+  --color-ink-600: #222c44;
+  --color-ink-500: #2e3a57;
+  --color-line: #1e2638;
+  --color-line-strong: #2a3550;
+  --color-fg: #d6deef;
+  --color-fg-dim: #95a3c0;
+  --color-fg-muted: #66738f;
+  --color-brand: #e8a020;
+  --color-cyan: #22d3ee;
+  --color-cyan-dim: #0e7490;
+  --color-blue: #3b82f6;
+  --color-ok: #10b981;
+  --color-warn: #f59e0b;
+  --color-crit: #ef4444;
+  --color-high: #f97316;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-ink-900 text-fg font-sans antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 85% -10%, rgba(34, 211, 238, 0.06), transparent 60%),
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: auto, 64px 64px, 64px 64px;
+  background-attachment: fixed;
+}
+:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; }
+::selection { background: rgba(34, 211, 238, 0.3); }
+* { scrollbar-width: thin; scrollbar-color: #2a3550 transparent; }
+
+.label { @apply font-mono text-[11px] uppercase tracking-[0.14em] text-fg-muted; }
+.mono { @apply font-mono; }
+.card { @apply rounded-lg border border-line bg-ink-800/80 backdrop-blur-sm; }
+.input {
+  @apply w-full rounded-md border border-line-strong bg-ink-850 px-3 py-2 text-sm text-fg placeholder:text-fg-muted
+    focus:border-cyan focus:outline-none focus:ring-1 focus:ring-cyan/40 disabled:opacity-50;
+}
+.link { @apply text-cyan underline-offset-2 hover:underline; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
